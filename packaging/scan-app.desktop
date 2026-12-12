@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Scan App
+GenericName=Document Scanner
+Comment=Scan multi-page letters with OCR and WebDAV upload
+Exec=scan-app
+Icon=scanner
+Terminal=false
+Categories=Graphics;Scanning;Office;Qt;
+StartupNotify=true
+SingleMainWindow=true

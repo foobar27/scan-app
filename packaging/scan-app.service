@@ -1,0 +1,13 @@
+[Unit]
+Description=Scan App background tray and scanbd event watcher
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/scan-app --background
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=graphical-session.target
